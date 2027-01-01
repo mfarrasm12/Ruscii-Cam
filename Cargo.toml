@@ -1,0 +1,23 @@
+[package]
+name = "ascii_cam"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.38.1"
+font8x8 = "0.3.1"
+image = { version = "0.25.10", default-features = false, features = ["png"] }
+gif = "0.14.2"
+chrono = "0.4"
+
+[target.'cfg(windows)'.dependencies]
+nokhwa = { version = "0.10.11", default-features = false, features = ["input-msmf"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+nokhwa = { version = "0.10.11", default-features = false, features = ["input-v4l"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+nokhwa = { version = "0.10.11", default-features = false, features = ["input-avfoundation"] }
+
+[profile.dev.package."*"]
+opt-level = 2
