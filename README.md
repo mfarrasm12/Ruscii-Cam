@@ -185,5 +185,4 @@ git push -u origin main
 
 ## License
 
-No license file is included yet. Add one (for example MIT or Apache-2.0) before publishing if you
-want others to be able to reuse the code.
+No license file is included yet.
