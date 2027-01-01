@@ -1,4 +1,4 @@
-# ASCII Cam
+# RUSCII Cam
 
 Turn your webcam into a live, animated ASCII picture in a native desktop window.
 
